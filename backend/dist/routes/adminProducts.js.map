@@ -1,0 +1,1 @@
+{"version":3,"file":"adminProducts.js","sourceRoot":"","sources":["../../src/routes/adminProducts.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,SAAS,CAAC;AACjC,OAAO,EAAE,oBAAoB,EAAE,MAAM,0CAA0C,CAAC;AAChF,OAAO,EAAE,gBAAgB,EAAE,MAAM,6BAA6B,CAAC;AAE/D,MAAM,CAAC,MAAM,mBAAmB,GAAG,MAAM,EAAE,CAAC;AAE5C,mBAAmB,CAAC,IAAI,CAAC,WAAW,EAAE,gBAAgB,EAAE,oBAAoB,CAAC,CAAC"}
